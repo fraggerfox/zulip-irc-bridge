@@ -16,7 +16,7 @@ jobs:
       # golangci-lint v2 `run` also reports formatter (gofumpt/goimports)
       # violations as issues, so this single step covers lint + fmt.
       # Config lives in .golangci.yml.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
 
